@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<!--
+* CoreUI Free Laravel Bootstrap Admin Template
+* @version  v2.0.1
+* @link  https://coreui.io
+* Copyright (c) 2020 creativeLabs Łukasz Holeczek
+* Licensed under MIT (https://coreui.io/license)
+-->
+
+<html lang="en">
+  <head>
+    <base href="./">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta name="description" content="CoreUI - Open Source Bootstrap Admin Template">
+    <meta name="author" content="Łukasz Holeczek">
+    <meta name="keyword" content="Bootstrap,Admin,Template,Open,Source,jQuery,CSS,HTML,RWD,Dashboard">
+    <title>Admin</title>
+    <link rel="apple-touch-icon" sizes="57x57" href="assets/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="assets/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="assets/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="assets/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="assets/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="assets/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="assets/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="assets/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="assets/favicon/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- slecet 2-->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script> -->
+    <!-- Icons-->
+    <link href="https://admin.inter-nat.com/css/free.min.css" rel="stylesheet"> <!-- icons -->
+    <link href="https://admin.inter-nat.com/css/flag-icon.min.css" rel="stylesheet"> <!-- icons -->
+    <!-- Main styles for this application-->
+    <link href="https://admin.inter-nat.com/css/style.css" rel="stylesheet">
+    <link href="//cdn.datatables.net/2.0.3/css/dataTables.dataTables.min.css" rel="stylesheet" />
+
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.3/css/bootstrap.min.css" />
+    <link href="https://cdn.datatables.net/1.10.16/css/jquery.dataTables.min.css" rel="stylesheet">
+    <link href="https://cdn.datatables.net/1.10.19/css/dataTables.bootstrap4.min.css" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.0/jquery.validate.js"></script>
+    <script src="https://cdn.datatables.net/1.10.16/js/jquery.dataTables.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.19/js/dataTables.bootstrap4.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <link href="https://admin.inter-nat.com/assets/DataTables/datatables.min.css" rel="stylesheet" />
+
+    <script src="https://admin.inter-nat.com/assets/DataTables/datatables.min.js"></script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-118965717-3"></script>
+    <script>
+
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      // Shared ID
+      gtag('config', 'UA-118965717-3');
+      // Bootstrap ID
+      gtag('config', 'UA-118965717-5');
+    </script>
+
+    <link href="https://admin.inter-nat.com/css/coreui-chartjs.css" rel="stylesheet">
+  <link rel='stylesheet' type='text/css' property='stylesheet' href='//admin.inter-nat.com/_debugbar/assets/stylesheets?v=1712744719&theme=auto' data-turbolinks-eval='false' data-turbo-eval='false'><script src='//admin.inter-nat.com/_debugbar/assets/javascript?v=1712744719' data-turbolinks-eval='false' data-turbo-eval='false'></script><script data-turbo-eval="false">jQuery.noConflict(true);</script>
+<script> Sfdump = window.Sfdump || (function (doc) { var refStyle = doc.createElement('style'), rxEsc = /([.*+?^${}()|\[\]\/\\])/g, idRx = /\bsf-dump-\d+-ref[012]\w+\b/, keyHint = 0 <= navigator.platform.toUpperCase().indexOf('MAC') ? 'Cmd' : 'Ctrl', addEventListener = function (e, n, cb) { e.addEventListener(n, cb, false); }; refStyle.innerHTML = '.phpdebugbar pre.sf-dump .sf-dump-compact, .sf-dump-str-collapse .sf-dump-str-collapse, .sf-dump-str-expand .sf-dump-str-expand { display: none; }'; doc.head.appendChild(refStyle); refStyle = doc.createElement('style'); doc.head.appendChild(refStyle); if (!doc.addEventListener) { addEventListener = function (element, eventName, callback) { element.attachEvent('on' + eventName, function (e) { e.preventDefault = function () {e.returnValue = false;}; e.target = e.srcElement; callback(e); }); }; } function toggle(a, recursive) { var s = a.nextSibling || {}, oldClass = s.className, arrow, newClass; if (/\bsf-dump-compact\b/.test(oldClass)) { arrow = '▼'; newClass = 'sf-dump-expanded'; } else if (/\bsf-dump-expanded\b/.test(oldClass)) { arrow = '▶'; newClass = 'sf-dump-compact'; } else { return false; } if (doc.createEvent && s.dispatchEvent) { var event = doc.createEvent('Event'); event.initEvent('sf-dump-expanded' === newClass ? 'sfbeforedumpexpand' : 'sfbeforedumpcollapse', true, false); s.dispatchEvent(event); } a.lastChild.innerHTML = arrow; s.className = s.className.replace(/\bsf-dump-(compact|expanded)\b/, newClass); if (recursive) { try { a = s.querySelectorAll('.'+oldClass); for (s = 0; s < a.length; ++s) { if (-1 == a[s].className.indexOf(newClass)) { a[s].className = newClass; a[s].previousSibling.lastChild.innerHTML = arrow; } } } catch (e) { } } return true; }; function collapse(a, recursive) { var s = a.nextSibling || {}, oldClass = s.className; if (/\bsf-dump-expanded\b/.test(oldClass)) { toggle(a, recursive); return true; } return false; }; function expand(a, recursive) { var s = a.nextSibling || {}, oldClass = s.className; if (/\bsf-dump-compact\b/.test(oldClass)) { toggle(a, recursive); return true; } return false; }; function collapseAll(root) { var a = root.querySelector('a.sf-dump-toggle'); if (a) { collapse(a, true); expand(a); return true; } return false; } function reveal(node) { var previous, parents = []; while ((node = node.parentNode || {}) && (previous = node.previousSibling) && 'A' === previous.tagName) { parents.push(previous); } if (0 !== parents.length) { parents.forEach(function (parent) { expand(parent); }); return true; } return false; } function highlight(root, activeNode, nodes) { resetHighlightedNodes(root); Array.from(nodes||[]).forEach(function (node) { if (!/\bsf-dump-highlight\b/.test(node.className)) { node.className = node.className + ' sf-dump-highlight'; } }); if (!/\bsf-dump-highlight-active\b/.test(activeNode.className)) { activeNode.className = activeNode.className + ' sf-dump-highlight-active'; } } function resetHighlightedNodes(root) { Array.from(root.querySelectorAll('.sf-dump-str, .sf-dump-key, .sf-dump-public, .sf-dump-protected, .sf-dump-private')).forEach(function (strNode) { strNode.className = strNode.className.replace(/\bsf-dump-highlight\b/, ''); strNode.className = strNode.className.replace(/\bsf-dump-highlight-active\b/, ''); }); } return function (root, x) { root = doc.getElementById(root); var indentRx = new RegExp('^('+(root.getAttribute('data-indent-pad') || ' ').replace(rxEsc, '\\$1')+')+', 'm'), options = {"maxDepth":1,"maxStringLength":160,"fileLinkFormat":false}, elt = root.getElementsByTagName('A'), len = elt.length, i = 0, s, h, t = []; while (i < len) t.push(elt[i++]); for (i in x) { options[i] = x[i]; } function a(e, f) { addEventListener(root, e, function (e, n) { if ('A' == e.target.tagName) { f(e.target, e); } else if ('A' == e.target.parentNode.tagName) { f(e.target.parentNode, e); } else { n = /\bsf-dump-ellipsis\b/.test(e.target.className) ? e.target.parentNode : e.target; if ((n = n.nextElementSibling) && 'A' == n.tagName) { if (!/\bsf-dump-toggle\b/.test(n.className)) { n = n.nextElementSibling || n; } f(n, e, true); } } }); }; function isCtrlKey(e) { return e.ctrlKey || e.metaKey; } function xpathString(str) { var parts = str.match(/[^'"]+|['"]/g).map(function (part) { if ("'" == part) { return '"\'"'; } if ('"' == part) { return "'\"'"; } return "'" + part + "'"; }); return "concat(" + parts.join(",") + ", '')"; } function xpathHasClass(className) { return "contains(concat(' ', normalize-space(@class), ' '), ' " + className +" ')"; } addEventListener(root, 'mouseover', function (e) { if ('' != refStyle.innerHTML) { refStyle.innerHTML = ''; } }); a('mouseover', function (a, e, c) { if (c) { e.target.style.cursor = "pointer"; } else if (a = idRx.exec(a.className)) { try { refStyle.innerHTML = '.phpdebugbar pre.sf-dump .'+a[0]+'{background-color: #B729D9; color: #FFF !important; border-radius: 2px}'; } catch (e) { } } }); a('click', function (a, e, c) { if (/\bsf-dump-toggle\b/.test(a.className)) { e.preventDefault(); if (!toggle(a, isCtrlKey(e))) { var r = doc.getElementById(a.getAttribute('href').slice(1)), s = r.previousSibling, f = r.parentNode, t = a.parentNode; t.replaceChild(r, a); f.replaceChild(a, s); t.insertBefore(s, r); f = f.firstChild.nodeValue.match(indentRx); t = t.firstChild.nodeValue.match(indentRx); if (f && t && f[0] !== t[0]) { r.innerHTML = r.innerHTML.replace(new RegExp('^'+f[0].replace(rxEsc, '\\$1'), 'mg'), t[0]); } if (/\bsf-dump-compact\b/.test(r.className)) { toggle(s, isCtrlKey(e)); } } if (c) { } else if (doc.getSelection) { try { doc.getSelection().removeAllRanges(); } catch (e) { doc.getSelection().empty(); } } else { doc.selection.empty(); } } else if (/\bsf-dump-str-toggle\b/.test(a.className)) { e.preventDefault(); e = a.parentNode.parentNode; e.className = e.className.replace(/\bsf-dump-str-(expand|collapse)\b/, a.parentNode.className); } }); elt = root.getElementsByTagName('SAMP'); len = elt.length; i = 0; while (i < len) t.push(elt[i++]); len = t.length; for (i = 0; i < len; ++i) { elt = t[i]; if ('SAMP' == elt.tagName) { a = elt.previousSibling || {}; if ('A' != a.tagName) { a = doc.createElement('A'); a.className = 'sf-dump-ref'; elt.parentNode.insertBefore(a, elt); } else { a.innerHTML += ' '; } a.title = (a.title ? a.title+'\n[' : '[')+keyHint+'+click] Expand all children'; a.innerHTML += elt.className == 'sf-dump-compact' ? '<span>▶</span>' : '<span>▼</span>'; a.className += ' sf-dump-toggle'; x = 1; if ('sf-dump' != elt.parentNode.className) { x += elt.parentNode.getAttribute('data-depth')/1; } } else if (/\bsf-dump-ref\b/.test(elt.className) && (a = elt.getAttribute('href'))) { a = a.slice(1); elt.className += ' '+a; if (/[\[{]$/.test(elt.previousSibling.nodeValue)) { a = a != elt.nextSibling.id && doc.getElementById(a); try { s = a.nextSibling; elt.appendChild(a); s.parentNode.insertBefore(a, s); if (/^[@#]/.test(elt.innerHTML)) { elt.innerHTML += ' <span>▶</span>'; } else { elt.innerHTML = '<span>▶</span>'; elt.className = 'sf-dump-ref'; } elt.className += ' sf-dump-toggle'; } catch (e) { if ('&' == elt.innerHTML.charAt(0)) { elt.innerHTML = '…'; elt.className = 'sf-dump-ref'; } } } } } if (doc.evaluate && Array.from && root.children.length > 1) { root.setAttribute('tabindex', 0); SearchState = function () { this.nodes = []; this.idx = 0; }; SearchState.prototype = { next: function () { if (this.isEmpty()) { return this.current(); } this.idx = this.idx < (this.nodes.length - 1) ? this.idx + 1 : 0; return this.current(); }, previous: function () { if (this.isEmpty()) { return this.current(); } this.idx = this.idx > 0 ? this.idx - 1 : (this.nodes.length - 1); return this.current(); }, isEmpty: function () { return 0 === this.count(); }, current: function () { if (this.isEmpty()) { return null; } return this.nodes[this.idx]; }, reset: function () { this.nodes = []; this.idx = 0; }, count: function () { return this.nodes.length; }, }; function showCurrent(state) { var currentNode = state.current(), currentRect, searchRect; if (currentNode) { reveal(currentNode); highlight(root, currentNode, state.nodes); if ('scrollIntoView' in currentNode) { currentNode.scrollIntoView(true); currentRect = currentNode.getBoundingClientRect(); searchRect = search.getBoundingClientRect(); if (currentRect.top < (searchRect.top + searchRect.height)) { window.scrollBy(0, -(searchRect.top + searchRect.height + 5)); } } } counter.textContent = (state.isEmpty() ? 0 : state.idx + 1) + ' of ' + state.count(); } var search = doc.createElement('div'); search.className = 'sf-dump-search-wrapper sf-dump-search-hidden'; search.innerHTML = ' <input type="text" class="sf-dump-search-input"> <span class="sf-dump-search-count">0 of 0<\/span> <button type="button" class="sf-dump-search-input-previous" tabindex="-1"> <svg viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path d="M1683 1331l-166 165q-19 19-45 19t-45-19L896 965l-531 531q-19 19-45 19t-45-19l-166-165q-19-19-19-45.5t19-45.5l742-741q19-19 45-19t45 19l742 741q19 19 19 45.5t-19 45.5z"\/><\/svg> <\/button> <button type="button" class="sf-dump-search-input-next" tabindex="-1"> <svg viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path d="M1683 808l-742 741q-19 19-45 19t-45-19L109 808q-19-19-19-45.5t19-45.5l166-165q19-19 45-19t45 19l531 531 531-531q19-19 45-19t45 19l166 165q19 19 19 45.5t-19 45.5z"\/><\/svg> <\/button> '; root.insertBefore(search, root.firstChild); var state = new SearchState(); var searchInput = search.querySelector('.sf-dump-search-input'); var counter = search.querySelector('.sf-dump-search-count'); var searchInputTimer = 0; var previousSearchQuery = ''; addEventListener(searchInput, 'keyup', function (e) { var searchQuery = e.target.value; /* Don't perform anything if the pressed key didn't change the query */ if (searchQuery === previousSearchQuery) { return; } previousSearchQuery = searchQuery; clearTimeout(searchInputTimer); searchInputTimer = setTimeout(function () { state.reset(); collapseAll(root); resetHighlightedNodes(root); if ('' === searchQuery) { counter.textContent = '0 of 0'; return; } var classMatches = [ "sf-dump-str", "sf-dump-key", "sf-dump-public", "sf-dump-protected", "sf-dump-private", ].map(xpathHasClass).join(' or '); var xpathResult = doc.evaluate('.//span[' + classMatches + '][contains(translate(child::text(), ' + xpathString(searchQuery.toUpperCase()) + ', ' + xpathString(searchQuery.toLowerCase()) + '), ' + xpathString(searchQuery.toLowerCase()) + ')]', root, null, XPathResult.ORDERED_NODE_ITERATOR_TYPE, null); while (node = xpathResult.iterateNext()) state.nodes.push(node); showCurrent(state); }, 400); }); Array.from(search.querySelectorAll('.sf-dump-search-input-next, .sf-dump-search-input-previous')).forEach(function (btn) { addEventListener(btn, 'click', function (e) { e.preventDefault(); -1 !== e.target.className.indexOf('next') ? state.next() : state.previous(); searchInput.focus(); collapseAll(root); showCurrent(state); }) }); addEventListener(root, 'keydown', function (e) { var isSearchActive = !/\bsf-dump-search-hidden\b/.test(search.className); if ((114 === e.keyCode && !isSearchActive) || (isCtrlKey(e) && 70 === e.keyCode)) { /* F3 or CMD/CTRL + F */ if (70 === e.keyCode && document.activeElement === searchInput) { /* * If CMD/CTRL + F is hit while having focus on search input, * the user probably meant to trigger browser search instead. * Let the browser execute its behavior: */ return; } e.preventDefault(); search.className = search.className.replace(/\bsf-dump-search-hidden\b/, ''); searchInput.focus(); } else if (isSearchActive) { if (27 === e.keyCode) { /* ESC key */ search.className += ' sf-dump-search-hidden'; e.preventDefault(); resetHighlightedNodes(root); searchInput.value = ''; } else if ( (isCtrlKey(e) && 71 === e.keyCode) /* CMD/CTRL + G */ || 13 === e.keyCode /* Enter */ || 114 === e.keyCode /* F3 */ ) { e.preventDefault(); e.shiftKey ? state.previous() : state.next(); collapseAll(root); showCurrent(state); } } }); } if (0 >= options.maxStringLength) { return; } try { elt = root.querySelectorAll('.sf-dump-str'); len = elt.length; i = 0; t = []; while (i < len) t.push(elt[i++]); len = t.length; for (i = 0; i < len; ++i) { elt = t[i]; s = elt.innerText || elt.textContent; x = s.length - options.maxStringLength; if (0 < x) { h = elt.innerHTML; elt[elt.innerText ? 'innerText' : 'textContent'] = s.substring(0, options.maxStringLength); elt.className += ' sf-dump-str-collapse'; elt.innerHTML = '<span class=sf-dump-str-collapse>'+h+'<a class="sf-dump-ref sf-dump-str-toggle" title="Collapse"> ◀</a></span>'+ '<span class=sf-dump-str-expand>'+elt.innerHTML+'<a class="sf-dump-ref sf-dump-str-toggle" title="'+x+' remaining characters"> ▶</a></span>'; } } } catch (e) { } }; })(document); </script><style> .phpdebugbar pre.sf-dump { display: block; white-space: pre; padding: 5px; overflow: initial !important; } .phpdebugbar pre.sf-dump:after { content: ""; visibility: hidden; display: block; height: 0; clear: both; } .phpdebugbar pre.sf-dump span { display: inline; } .phpdebugbar pre.sf-dump a { text-decoration: none; cursor: pointer; border: 0; outline: none; color: inherit; } .phpdebugbar pre.sf-dump img { max-width: 50em; max-height: 50em; margin: .5em 0 0 0; padding: 0; background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAHUlEQVQY02O8zAABilCaiQEN0EeA8QuUcX9g3QEAAjcC5piyhyEAAAAASUVORK5CYII=) #D3D3D3; } .phpdebugbar pre.sf-dump .sf-dump-ellipsis { display: inline-block; overflow: visible; text-overflow: ellipsis; max-width: 5em; white-space: nowrap; overflow: hidden; vertical-align: top; } .phpdebugbar pre.sf-dump .sf-dump-ellipsis+.sf-dump-ellipsis { max-width: none; } .phpdebugbar pre.sf-dump code { display:inline; padding:0; background:none; } .sf-dump-public.sf-dump-highlight, .sf-dump-protected.sf-dump-highlight, .sf-dump-private.sf-dump-highlight, .sf-dump-str.sf-dump-highlight, .sf-dump-key.sf-dump-highlight { background: rgba(111, 172, 204, 0.3); border: 1px solid #7DA0B1; border-radius: 3px; } .sf-dump-public.sf-dump-highlight-active, .sf-dump-protected.sf-dump-highlight-active, .sf-dump-private.sf-dump-highlight-active, .sf-dump-str.sf-dump-highlight-active, .sf-dump-key.sf-dump-highlight-active { background: rgba(253, 175, 0, 0.4); border: 1px solid #ffa500; border-radius: 3px; } .phpdebugbar pre.sf-dump .sf-dump-search-hidden { display: none !important; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper { font-size: 0; white-space: nowrap; margin-bottom: 5px; display: flex; position: -webkit-sticky; position: sticky; top: 5px; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > * { vertical-align: top; box-sizing: border-box; height: 21px; font-weight: normal; border-radius: 0; background: #FFF; color: #757575; border: 1px solid #BBB; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > input.sf-dump-search-input { padding: 3px; height: 21px; font-size: 12px; border-right: none; border-top-left-radius: 3px; border-bottom-left-radius: 3px; color: #000; min-width: 15px; width: 100%; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-next, .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-previous { background: #F2F2F2; outline: none; border-left: none; font-size: 0; line-height: 0; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-next { border-top-right-radius: 3px; border-bottom-right-radius: 3px; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-next > svg, .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-previous > svg { pointer-events: none; width: 12px; height: 12px; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-count { display: inline-block; padding: 0 5px; margin: 0; border-left: none; line-height: 21px; font-size: 12px; }.phpdebugbar pre.sf-dump, .phpdebugbar pre.sf-dump .sf-dump-default{word-wrap: break-word; white-space: pre-wrap; word-break: normal}.phpdebugbar pre.sf-dump .sf-dump-num{font-weight:bold; color:#1299DA}.phpdebugbar pre.sf-dump .sf-dump-const{font-weight:bold}.phpdebugbar pre.sf-dump .sf-dump-str{font-weight:bold; color:#3A9B26}.phpdebugbar pre.sf-dump .sf-dump-note{color:#1299DA}.phpdebugbar pre.sf-dump .sf-dump-ref{color:#7B7B7B}.phpdebugbar pre.sf-dump .sf-dump-public{color:#000000}.phpdebugbar pre.sf-dump .sf-dump-protected{color:#000000}.phpdebugbar pre.sf-dump .sf-dump-private{color:#000000}.phpdebugbar pre.sf-dump .sf-dump-meta{color:#B729D9}.phpdebugbar pre.sf-dump .sf-dump-key{color:#3A9B26}.phpdebugbar pre.sf-dump .sf-dump-index{color:#1299DA}.phpdebugbar pre.sf-dump .sf-dump-ellipsis{color:#A0A000}.phpdebugbar pre.sf-dump .sf-dump-ns{user-select:none;}.phpdebugbar pre.sf-dump .sf-dump-ellipsis-note{color:#1299DA}</style>
+</head>
+
+
+
+  <body class="c-app">
+    <div class="c-sidebar c-sidebar-dark c-sidebar-fixed c-sidebar-lg-show" id="sidebar">
+
+      <div class="c-sidebar-brand ">
+            <img class="c-sidebar-brand-full pull-left " src="https://admin.inter-nat.com/assets/brand/logo_dark_lg.png" width="50" height="50" alt="Logo">
+            <img class="c-sidebar-brand-minimized pull-left " src="https://admin.inter-nat.com/assets/brand/logo_dark_lg.png" width="50" height="50" alt="Logo">
+            <span class="badge badge-light h2">Administration des Ecoles</span>
+        </div>
+        <ul class="c-sidebar-nav">
+                                                        <li class="c-sidebar-nav-item">
+                        <a class="c-sidebar-nav-link" href="https://admin.inter-nat.com">
+                                                                                    <i class="cil-speedometer c-sidebar-nav-icon"></i>
+                                                     
+                        Dashboard
+                        </a>
+                    </li>
+                                                                <li class="c-sidebar-nav-dropdown"><a class="c-sidebar-nav-dropdown-toggle" href="#"><i class="cil-calculator c-sidebar-nav-icon"></i>Configurations</a><ul class="c-sidebar-nav-dropdown-items"><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/notes"><span class="c-sidebar-nav-icon"></span>Notes</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/users"><span class="c-sidebar-nav-icon"></span>Users</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/mail"><span class="c-sidebar-nav-icon"></span>Email</a></li></ul></li>                                                                <li class="c-sidebar-nav-dropdown"><a class="c-sidebar-nav-dropdown-toggle" href="#"><i class="cil-bell c-sidebar-nav-icon"></i>Gestion EIMCT</a><ul class="c-sidebar-nav-dropdown-items"><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/admissions?school_id=EIMCT"><span class="c-sidebar-nav-icon"></span>Admissions</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/payments?school_id=EIMCT"><span class="c-sidebar-nav-icon"></span>Paiements</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/articles?school_id=EIMCT"><span class="c-sidebar-nav-icon"></span>Articles</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/programmes?school_id=EIMCT"><span class="c-sidebar-nav-icon"></span>Programmes</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/students?school_id=EIMCT"><span class="c-sidebar-nav-icon"></span>Etudiants</a></li></ul></li>                                                                <li class="c-sidebar-nav-dropdown"><a class="c-sidebar-nav-dropdown-toggle" href="#"><i class="cil-bell c-sidebar-nav-icon"></i>Gestion EIEGI</a><ul class="c-sidebar-nav-dropdown-items"><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/admissions?school_id=EIEGI"><span class="c-sidebar-nav-icon"></span>Admissions</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/payments?school_id=EIEGI"><span class="c-sidebar-nav-icon"></span>Paiements</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/articles?school_id=EIEGI"><span class="c-sidebar-nav-icon"></span>Articles</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/programmes?school_id=EIEGI"><span class="c-sidebar-nav-icon"></span>Programmes</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/students?school_id=EIEGI"><span class="c-sidebar-nav-icon"></span>Etudiants</a></li></ul></li>                                                                <li class="c-sidebar-nav-dropdown"><a class="c-sidebar-nav-dropdown-toggle" href="#"><i class="cil-bell c-sidebar-nav-icon"></i>Gestion HUPEJUS</a><ul class="c-sidebar-nav-dropdown-items"><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/admissions?school_id=HUPEJUS"><span class="c-sidebar-nav-icon"></span>Admissions</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/payments?school_id=HUPEJUS"><span class="c-sidebar-nav-icon"></span>Paiements</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/articles?school_id=HUPEJUS"><span class="c-sidebar-nav-icon"></span>Articles</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/programmes?school_id=HUPEJUS"><span class="c-sidebar-nav-icon"></span>Programmes</a></li><li class="c-sidebar-nav-item"><a class="c-sidebar-nav-link" href="https://admin.inter-nat.com/students?school_id=HUPEJUS"><span class="c-sidebar-nav-icon"></span>Etudiants</a></li></ul></li>                                            </ul>
+        <button class="c-sidebar-minimizer c-class-toggler" type="button" data-target="_parent" data-class="c-sidebar-minimized"></button>
+    </div>
+      <div class="c-wrapper">
+      <header class="c-header c-header-light c-header-fixed c-header-with-subheader">
+        <button class="c-header-toggler c-class-toggler d-lg-none mr-auto" type="button" data-target="#sidebar" data-class="c-sidebar-show"><span class="c-header-toggler-icon"></span></button><a class="c-header-brand d-sm-none" href="#"><img class="c-header-brand" src="{{ url('/assets/brand/logo_light.png" width="97" height="46" alt="Admin Logo"></a>
+        <button class="c-header-toggler c-class-toggler ml-3 d-md-down-none" type="button" data-target="#sidebar" data-class="c-sidebar-lg-show" responsive="true"><span class="c-header-toggler-icon"></span></button>
+        <ul class="c-header-nav d-md-down-none"><li class="c-header-nav-item dropdown px-3"><a class="c-header-nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false" href="#">Pages</a><div class="dropdown-menu"><a class="c-header-nav-link dropdown-item" href="http://localhost/"><span class="c-header-nav-icon"></span>Dashboard</a><a class="c-header-nav-link dropdown-item" href="http://localhost/notes"><span class="c-header-nav-icon"></span>Notes</a><a class="c-header-nav-link dropdown-item" href="http://localhost/users"><span class="c-header-nav-icon"></span>Users</a></div></li><li class="c-header-nav-item dropdown px-3"><a class="c-header-nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false" href="#">Settings</a><div class="dropdown-menu"><a class="c-header-nav-link dropdown-item" href="http://localhost/menu/menu"><span class="c-header-nav-icon"></span>Edit menu</a><a class="c-header-nav-link dropdown-item" href="http://localhost/menu/element"><span class="c-header-nav-icon"></span>Edit menu elements</a><a class="c-header-nav-link dropdown-item" href="http://localhost/roles"><span class="c-header-nav-icon"></span>Edit roles</a><a class="c-header-nav-link dropdown-item" href="http://localhost/media"><span class="c-header-nav-icon"></span>Media</a></div></li></ul>  
+        <ul class="c-header-nav ml-auto mr-4">
+        admin
+          <li class="c-header-nav-item dropdown"><a class="c-header-nav-link" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+          <div class="c-avatar">
+              <img class="c-avatar-img" src="https://admin.inter-nat.com/assets/img/avatars/avatar.png" alt="Utilisateur"> 
+              
+            </div>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right pt-0">
+              <div class="dropdown-header bg-light py-2"><strong> admin</strong><br>admin@inter-nat.com</div><a class="dropdown-item" href="#">
+                <svg class="c-icon mr-2">
+                  <use xlink:href="https://admin.inter-nat.com/icons/sprites/free.svg#cil-bell"></use>
+                </svg> Admissions<span class="badge badge-info ml-auto">0</span></a><a class="dropdown-item" href="#">
+                <svg class="c-icon mr-2">
+                  <use xlink:href="https://admin.inter-nat.com/icons/sprites/free.svg#cil-envelope-open"></use>
+                </svg> Messages<span class="badge badge-success ml-auto">0</span></a><a class="dropdown-item" href="#">
+                
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="#">
+                <svg class="c-icon mr-2">
+                  <use xlink:href="https://admin.inter-nat.com/icons/sprites/free.svg#cil-lock-locked"></use>
+                </svg> Bloquer le compte 
+              </a>
+                <a class="dropdown-item" href="#">
+                
+                <form action="https://admin.inter-nat.com/logout" method="POST">
+                   <input type="hidden" name="_token" value="zGMBx0v66P9VGrrDE8sahpD34XRwNyfd7rmiAFWq"> <button type="submit" 
+                class="btn btn-ghost-dark btn-block"><svg class="c-icon mr-2">
+                  <use xlink:href="https://admin.inter-nat.com/icons/sprites/free.svg#cil-account-logout"></use>
+                </svg>Déconnexion</button>
+              </form>
+            </a>
+            </div>
+          </li>
+        </ul>
+        <div class="c-subheader px-3">
+          <ol class="breadcrumb border-0 m-0">
+            <li class="breadcrumb-item"><a href="/">Admin</a></li>
+                                                                            <li class="breadcrumb-item active">dashboard</li>
+                                      </ol>
+        </div>
+    </header>
+      <div class="c-body">
+
+                          
+                    
+          <div class="container-fluid">
+            <div class="fade-in">
+              <div class="row">
+                <div class="col-sm-6 col-lg-3">
+                  <div class="card text-white bg-warning">
+                    <div class="card-body pb-0">
+                      <div class="btn-group float-right">
+                        <button class="btn btn-transparent dropdown-toggle p-0" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                          <svg class="c-icon">
+                            <use xlink:href="assets/icons/coreui/free-symbol-defs.svg#cui-settings"></use>
+                          </svg>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-right"><a class="dropdown-item" href="#">Action</a><a class="dropdown-item" href="#">Autre action</a><a class="dropdown-item" href="#">Autre chose</a></div>
+                      </div>
+                      <div class="text-value-lg">3</div>
+                      <div>Admissions en attente</div>
+                    </div>
+                    <div class="c-chart-wrapper mt-3 mx-3" style="height:70px;">
+                      <canvas class="chart" id="card-chart1" height="70"></canvas>
+                    </div>
+                  </div>
+                </div>
+                <!-- /.col-->
+                <div class="col-sm-6 col-lg-3">
+                  <div class="card text-white bg-success">
+                    <div class="card-body pb-0">
+                      <button class="btn btn-transparent p-0 float-right" type="button">
+                        <svg class="c-icon">
+                          <use xlink:href="assets/icons/coreui/free-symbol-defs.svg#cui-location-pin"></use>
+                        </svg>
+                      </button>
+                      <div class="text-value-lg">0</div>
+                      <div>Admissions validées</div>
+                    </div>
+                    <div class="c-chart-wrapper mt-3 mx-3" style="height:70px;">
+                      <canvas class="chart" id="card-chart2" height="70"></canvas>
+                    </div>
+                  </div>
+                </div>
+                <!-- /.col-->
+                <div class="col-sm-6 col-lg-3">
+                  <div class="card text-white bg-danger">
+                    <div class="card-body pb-0">
+                      <div class="btn-group float-right">
+                        <button class="btn btn-transparent dropdown-toggle p-0" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                          <svg class="c-icon">
+                            <use xlink:href="assets/icons/coreui/free-symbol-defs.svg#cui-settings"></use>
+                          </svg>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-right"><a class="dropdown-item" href="#">Action</a><a class="dropdown-item" href="#">Autre action</a><a class="dropdown-item" href="#">Autre chose</a></div>
+                      </div>
+                      <div class="text-value-lg">0</div>
+                      <div>Admissions rejetées</div>
+                    </div>
+                    <div class="c-chart-wrapper mt-3" style="height:70px;">
+                      <canvas class="chart" id="card-chart3" height="70"></canvas>
+                    </div>
+                  </div>
+                </div>
+                <!-- /.col-->
+                <div class="col-sm-6 col-lg-3">
+                  <div class="card text-white bg-info">
+                    <div class="card-body pb-0">
+                      <div class="btn-group float-right">
+                        <button class="btn btn-transparent dropdown-toggle p-0" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                          <svg class="c-icon">
+                            <use xlink:href="assets/icons/coreui/free-symbol-defs.svg#cui-settings"></use>
+                          </svg>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-right"><a class="dropdown-item" href="#">Action</a><a class="dropdown-item" href="#">Autre action</a><a class="dropdown-item" href="#">Autre chose</a></div>
+                      </div>
+                      <div class="text-value-lg">48</div>
+                      <div>Admissions totale</div>
+                    </div>
+                    <div class="c-chart-wrapper mt-3 mx-3" style="height:70px;">
+                      <canvas class="chart" id="card-chart4" height="70"></canvas>
+                    </div>
+                  </div>
+                </div>
+                <!-- /.col-->
+              </div>
+              <!-- /.row-->
+              <div class="card">
+                <div class="card-body">
+                  <div class="row">
+                    <div class="col-sm-5">
+                      <h4 class="card-title mb-0">Evolution des admissions</h4>
+                      <div class="small text-muted">Jan 2024</div>
+                    </div>
+                    <!-- /.col-->
+                    <div class="col-sm-7 d-none d-md-block">
+                      <button class="btn btn-primary float-right" type="button">
+                        <svg class="c-icon">
+                          <use xlink:href="assets/icons/coreui/free-symbol-defs.svg#cui-cloud-download"></use>
+                        </svg>
+                      </button>
+                      <div class="btn-group btn-group-toggle float-right mr-3" data-toggle="buttons">
+                        <label class="btn btn-outline-secondary">
+                          <input id="option1" type="radio" name="options" autocomplete="off"> Jour
+                        </label>
+                        <label class="btn btn-outline-secondary active">
+                          <input id="option2" type="radio" name="options" autocomplete="off" checked=""> Mois
+                        </label>
+                        <label class="btn btn-outline-secondary">
+                          <input id="option3" type="radio" name="options" autocomplete="off"> Année
+                        </label>
+                      </div>
+                    </div>
+                    <!-- /.col-->
+                  </div>
+                  <!-- /.row-->
+                  <div class="c-chart-wrapper" style="height:300px;margin-top:40px;">
+                    <canvas class="chart" id="main-chart" height="300"></canvas>
+                  </div>
+                </div>
+               
+              </div>
+              <!-- /.card-->
+              <!-- /.row-->
+              <div class="row">
+                <div class="col-md-12">
+                  <div class="card">
+                    <div class="card-header">Dernières requêtes d'admissions</div>
+                    <div class="card-body">
+                      <!-- /.row--><br>
+                      <table class="table table-responsive-sm table-hover table-outline mb-0">
+                        <thead class="thead-light">
+                          <tr>
+                            <th class="">
+                              <svg class="c-icon">
+                                <use xlink:href="assets/icons/coreui/free-symbol-defs.svg#cui-people"></use>
+                              </svg>
+                              Etudiant et date
+                            </th>
+                            <th>Statut</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                                                    <tr>
+                           
+                            <td>
+                              <div>ADAMBADJI Sourou Grégoire</div>
+                              <div class="small text-muted"><span>Nouveau</span> |<span class="badge badge-success">2025-11-26 12:40:31 </span></div>
+                            </td>
+                           
+                            <td>
+                            <span class="badge badge-success">A compléter</span>
+                            </td>
+                            
+                          </tr>
+                                                    <tr>
+                           
+                            <td>
+                              <div>Agbohouto Yvan Emeric Comlan Akpe</div>
+                              <div class="small text-muted"><span>Nouveau</span> |<span class="badge badge-success">2025-10-20 20:27:28 </span></div>
+                            </td>
+                           
+                            <td>
+                            <span class="badge badge-success">A compléter</span>
+                            </td>
+                            
+                          </tr>
+                                                    <tr>
+                           
+                            <td>
+                              <div>SAMBO Dotia Mouanz</div>
+                              <div class="small text-muted"><span>Nouveau</span> |<span class="badge badge-success">2025-10-18 10:46:04 </span></div>
+                            </td>
+                           
+                            <td>
+                            <span class="badge badge-success">A compléter</span>
+                            </td>
+                            
+                          </tr>
+                                                    <tr>
+                           
+                            <td>
+                              <div>SAGBOHAN Mirabelle</div>
+                              <div class="small text-muted"><span>Nouveau</span> |<span class="badge badge-success">2025-10-17 04:36:47 </span></div>
+                            </td>
+                           
+                            <td>
+                            <span class="badge badge-success">A compléter</span>
+                            </td>
+                            
+                          </tr>
+                                                    <tr>
+                           
+                            <td>
+                              <div>Hounkpe Geraldo</div>
+                              <div class="small text-muted"><span>Nouveau</span> |<span class="badge badge-success">2025-10-11 09:43:04 </span></div>
+                            </td>
+                           
+                            <td>
+                            <span class="badge badge-success">A compléter</span>
+                            </td>
+                            
+                          </tr>
+                                                   
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+                <!-- /.col-->
+              </div>
+              <!-- /.row-->
+            </div>
+          </div>
+
+          <main class="c-main">
+        </main>
+        <footer class="c-footer">
+  <div><a href="https://gtis-it.com">Inter-nat</a> &copy; 2024.</div>
+  <div class="ml-auto">Powered by&nbsp;<a href="https://gtis-it.com">GTIS</a></div>
+</footer>      </div>
+    </div>
+
+
+
+    <!-- CoreUI and necessary plugins-->
+    <script src="https://admin.inter-nat.com/js/coreui.bundle.min.js"></script>
+    <script src="https://admin.inter-nat.com/js/coreui-utils.js"></script>
+    <script>
+    $('.select2').select2(  {placeholder: 'Sélectionner une option'});
+      $('.select2').attr("style","width:100%;");
+      $('.select2_with_tag').select2(  {placeholder: 'Sélectionner une option',tags:true});
+</script>
+
+<script src="https://admin.inter-nat.com/js/jquery.min.js"></script>
+<script src="https://admin.inter-nat.com/js/bootstrap.min.js"></script>
+<script src="https://admin.inter-nat.com/js/jquery.dataTables.min.js"></script>
+<script src="https://admin.inter-nat.com/js/datatables.bootstrap.js"></script>
+<script src="https://admin.inter-nat.com/js/handlebars.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.0.0/jquery.mark.min.js"></script>
+<script>
+    $(function () {
+        var $input = $("input[name='keyword']"), $context = $(".keyword");
+        $input.on("input", function () {
+            var term = $(this).val();
+            $context.show().unmark();
+            if (term) {
+                $context.mark(term, {
+                    done: function () {
+                        $context.not(":has(mark)").hide();
+                    }
+                });
+            }
+        });
+        $('#search-filter').focus();
+    });
+</script>
+
+    <script src="https://admin.inter-nat.com/js/Chart.min.js"></script>
+    <script src="https://admin.inter-nat.com/js/coreui-chartjs.bundle.js"></script>
+    <script src="https://admin.inter-nat.com/js/main.js" defer></script>
+
+
+
+
+  <script type="text/javascript">
+var phpdebugbar = new PhpDebugBar.DebugBar();
+phpdebugbar.addIndicator("php_version", new PhpDebugBar.DebugBar.Indicator({"icon":"code","tooltip":"PHP Version"}), "right");
+phpdebugbar.addTab("messages", new PhpDebugBar.DebugBar.Tab({"icon":"list-alt","title":"Messages", "widget": new PhpDebugBar.Widgets.MessagesWidget()}));
+phpdebugbar.addIndicator("time", new PhpDebugBar.DebugBar.Indicator({"icon":"clock-o","tooltip":"Request Duration"}), "right");
+phpdebugbar.addTab("timeline", new PhpDebugBar.DebugBar.Tab({"icon":"tasks","title":"Timeline", "widget": new PhpDebugBar.Widgets.TimelineWidget()}));
+phpdebugbar.addIndicator("memory", new PhpDebugBar.DebugBar.Indicator({"icon":"cogs","tooltip":"Memory Usage"}), "right");
+phpdebugbar.addTab("exceptions", new PhpDebugBar.DebugBar.Tab({"icon":"bug","title":"Exceptions", "widget": new PhpDebugBar.Widgets.ExceptionsWidget()}));
+phpdebugbar.addTab("views", new PhpDebugBar.DebugBar.Tab({"icon":"leaf","title":"Views", "widget": new PhpDebugBar.Widgets.TemplatesWidget()}));
+phpdebugbar.addTab("route", new PhpDebugBar.DebugBar.Tab({"icon":"share","title":"Route", "widget": new PhpDebugBar.Widgets.HtmlVariableListWidget()}));
+phpdebugbar.addIndicator("currentroute", new PhpDebugBar.DebugBar.Indicator({"icon":"share","tooltip":"Route"}), "right");
+phpdebugbar.addTab("queries", new PhpDebugBar.DebugBar.Tab({"icon":"database","title":"Queries", "widget": new PhpDebugBar.Widgets.LaravelSQLQueriesWidget()}));
+phpdebugbar.addTab("models", new PhpDebugBar.DebugBar.Tab({"icon":"cubes","title":"Models", "widget": new PhpDebugBar.Widgets.HtmlVariableListWidget()}));
+phpdebugbar.addTab("emails", new PhpDebugBar.DebugBar.Tab({"icon":"inbox","title":"Mails", "widget": new PhpDebugBar.Widgets.MailsWidget()}));
+phpdebugbar.addTab("gate", new PhpDebugBar.DebugBar.Tab({"icon":"list-alt","title":"Gate", "widget": new PhpDebugBar.Widgets.MessagesWidget()}));
+phpdebugbar.addTab("session", new PhpDebugBar.DebugBar.Tab({"icon":"archive","title":"Session", "widget": new PhpDebugBar.Widgets.VariableListWidget()}));
+phpdebugbar.addTab("request", new PhpDebugBar.DebugBar.Tab({"icon":"tags","title":"Request", "widget": new PhpDebugBar.Widgets.HtmlVariableListWidget()}));
+phpdebugbar.setDataMap({
+"php_version": ["php.version", ],
+"messages": ["messages.messages", []],
+"messages:badge": ["messages.count", null],
+"time": ["time.duration_str", '0ms'],
+"timeline": ["time", {}],
+"memory": ["memory.peak_usage_str", '0B'],
+"exceptions": ["exceptions.exceptions", []],
+"exceptions:badge": ["exceptions.count", null],
+"views": ["views", []],
+"views:badge": ["views.nb_templates", 0],
+"route": ["route", {}],
+"currentroute": ["route.uri", ],
+"queries": ["queries", []],
+"queries:badge": ["queries.nb_statements", 0],
+"models": ["models.data", {}],
+"models:badge": ["models.count", 0],
+"emails": ["swiftmailer_mails.mails", []],
+"emails:badge": ["swiftmailer_mails.count", null],
+"gate": ["gate.messages", []],
+"gate:badge": ["gate.count", null],
+"session": ["session", {}],
+"request": ["request", {}]
+});
+phpdebugbar.restoreState();
+phpdebugbar.ajaxHandler = new PhpDebugBar.AjaxHandler(phpdebugbar, undefined, true);
+phpdebugbar.ajaxHandler.bindToFetch();
+phpdebugbar.ajaxHandler.bindToXHR();
+phpdebugbar.addDataSet({"__meta":{"id":"X70dc350173b44bd90971da457c8f7b48","datetime":"2025-11-29 04:57:32","utime":1764392252.837752,"method":"GET","uri":"\/dashboard","ip":"137.255.51.5"},"php":{"version":"8.2.10","interface":"apache2handler"},"messages":{"count":26,"messages":[{"message":"[04:57:32] LOG.warning: Callables of the form [\"Swift_SmtpTransport\", \"Swift_Transport_EsmtpTransport::__construct\"] are deprecated in \/var\/www\/html\/innter_nat_admin\/vendor\/swiftmailer\/swiftmailer\/lib\/classes\/Swift\/SmtpTransport.php on line 36","message_html":null,"is_string":false,"label":"warning","time":1764392252.764134,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.781721,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.781767,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.781807,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.781896,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.781933,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.781969,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782006,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782048,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.78213,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782167,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782202,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782237,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782275,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.78237,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782405,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.78244,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782475,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.782511,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.787811,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.787855,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.787893,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.787966,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.788003,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.78804,"xdebug_link":null,"collector":"log"},{"message":"[04:57:32] LOG.warning: strlen(): Passing null to parameter #1 ($string) of type string is deprecated in \/var\/www\/html\/innter_nat_admin\/app\/MenuBuilder\/MenuBuilder.php on line 68","message_html":null,"is_string":false,"label":"warning","time":1764392252.788077,"xdebug_link":null,"collector":"log"}]},"time":{"start":1764392252.75291,"end":1764392252.837791,"duration":0.08488106727600098,"duration_str":"84.88ms","measures":[{"label":"Booting","start":1764392252.75291,"relative_start":0,"end":1764392252.758931,"relative_end":1764392252.758931,"duration":0.006021022796630859,"duration_str":"6.02ms","memory":0,"memory_str":"0B","params":[],"collector":null},{"label":"Application","start":1764392252.758945,"relative_start":0.0060350894927978516,"end":1764392252.837792,"relative_end":9.5367431640625e-7,"duration":0.07884693145751953,"duration_str":"78.85ms","memory":0,"memory_str":"0B","params":[],"collector":null}]},"memory":{"peak_usage":2232792,"peak_usage_str":"2MB"},"exceptions":{"count":0,"exceptions":[]},"views":{"nb_templates":5,"templates":[{"name":"dashboard.homepage (resources\/views\/dashboard\/homepage.blade.php)","param_count":5,"params":["validatedAdmissions","pendingAdmissions","totalsAdmissions","rejectedAdmissions","admissions"],"type":"blade"},{"name":"dashboard.base (resources\/views\/dashboard\/base.blade.php)","param_count":12,"params":["__env","app","errors","appMenus","validatedAdmissions","pendingAdmissions","totalsAdmissions","rejectedAdmissions","admissions","__currentLoopData","admission","loop"],"type":"blade"},{"name":"dashboard.shared.nav-builder (resources\/views\/dashboard\/shared\/nav-builder.blade.php)","param_count":12,"params":["__env","app","errors","appMenus","validatedAdmissions","pendingAdmissions","totalsAdmissions","rejectedAdmissions","admissions","__currentLoopData","admission","loop"],"type":"blade"},{"name":"dashboard.shared.header (resources\/views\/dashboard\/shared\/header.blade.php)","param_count":12,"params":["__env","app","errors","appMenus","validatedAdmissions","pendingAdmissions","totalsAdmissions","rejectedAdmissions","admissions","__currentLoopData","admission","loop"],"type":"blade"},{"name":"dashboard.shared.footer (resources\/views\/dashboard\/shared\/footer.blade.php)","param_count":12,"params":["__env","app","errors","appMenus","validatedAdmissions","pendingAdmissions","totalsAdmissions","rejectedAdmissions","admissions","__currentLoopData","admission","loop"],"type":"blade"}]},"route":{"uri":"GET dashboard","middleware":"web, get.menu, auth, admin","controller":"App\\Http\\Controllers\\DashboardController@index","namespace":"App\\Http\\Controllers","where":[],"as":"generated::RjZGbPCNESimOXXL","file":"<a href=\"phpstorm:\/\/open?file=\/var\/www\/html\/innter_nat_admin\/app\/Http\/Controllers\/DashboardController.php&line=27\">app\/Http\/Controllers\/DashboardController.php:27-64<\/a>"},"queries":{"nb_statements":12,"nb_failed_statements":0,"accumulated_duration":0.017269999999999997,"accumulated_duration_str":"17.27ms","statements":[{"sql":"select * from `users` where `id` = 1 and `users`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":["1"],"hints":null,"show_copy":false,"backtrace":[{"index":15,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Auth\/EloquentUserProvider.php","line":53},{"index":16,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Auth\/SessionGuard.php","line":159},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Auth\/GuardHelpers.php","line":60},{"index":18,"namespace":"middleware","name":"auth","line":63},{"index":19,"namespace":"middleware","name":"auth","line":42}],"duration":0.00608,"duration_str":"6.08ms","stmt_id":"\/vendor\/laravel\/framework\/src\/Illuminate\/Auth\/EloquentUserProvider.php:53","connection":"internat_admin_db","start_percent":0,"width_percent":35.206},{"sql":"select `role_hierarchy`.`role_id`, `roles`.`name` from `role_hierarchy` inner join `roles` on `roles`.`id` = `role_hierarchy`.`role_id` order by `role_hierarchy`.`hierarchy` asc","type":"query","params":[],"bindings":[],"hints":null,"show_copy":false,"backtrace":[{"index":14,"namespace":"middleware","name":"get.menu","line":32},{"index":15,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Pipeline\/Pipeline.php","line":167},{"index":16,"namespace":null,"name":"\/app\/Http\/Middleware\/SessionExpired.php","line":26},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Pipeline\/Pipeline.php","line":167},{"index":18,"namespace":"middleware","name":"bindings","line":50}],"duration":0.0005899999999999999,"duration_str":"590\u03bcs","stmt_id":"middleware::get.menu:32","connection":"internat_admin_db","start_percent":35.206,"width_percent":3.416},{"sql":"select * from `menulist`","type":"query","params":[],"bindings":[],"hints":null,"show_copy":false,"backtrace":[{"index":15,"namespace":"middleware","name":"get.menu","line":54},{"index":16,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Pipeline\/Pipeline.php","line":167},{"index":17,"namespace":null,"name":"\/app\/Http\/Middleware\/SessionExpired.php","line":26},{"index":18,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Pipeline\/Pipeline.php","line":167},{"index":19,"namespace":"middleware","name":"bindings","line":50}],"duration":0.00515,"duration_str":"5.15ms","stmt_id":"middleware::get.menu:54","connection":"internat_admin_db","start_percent":38.622,"width_percent":29.82},{"sql":"select `menus`.* from `menus` inner join `menu_role` on `menus`.`id` = `menu_role`.`menus_id` where `menus`.`menu_id` = 1 and `menu_role`.`role_name` = 'admin' order by `menus`.`sequence` asc","type":"query","params":[],"bindings":["1","admin"],"hints":null,"show_copy":false,"backtrace":[{"index":14,"namespace":null,"name":"\/app\/Http\/Menus\/GetSidebarMenu.php","line":27},{"index":15,"namespace":null,"name":"\/app\/Http\/Menus\/GetSidebarMenu.php","line":46},{"index":16,"namespace":"middleware","name":"get.menu","line":58},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Pipeline\/Pipeline.php","line":167},{"index":18,"namespace":null,"name":"\/app\/Http\/Middleware\/SessionExpired.php","line":26}],"duration":0.00064,"duration_str":"640\u03bcs","stmt_id":"\/app\/Http\/Menus\/GetSidebarMenu.php:27","connection":"internat_admin_db","start_percent":68.442,"width_percent":3.706},{"sql":"select `menus`.* from `menus` inner join `menu_role` on `menus`.`id` = `menu_role`.`menus_id` where `menus`.`menu_id` = 2 and `menu_role`.`role_name` = 'admin' order by `menus`.`sequence` asc","type":"query","params":[],"bindings":["2","admin"],"hints":null,"show_copy":false,"backtrace":[{"index":14,"namespace":null,"name":"\/app\/Http\/Menus\/GetSidebarMenu.php","line":27},{"index":15,"namespace":null,"name":"\/app\/Http\/Menus\/GetSidebarMenu.php","line":46},{"index":16,"namespace":"middleware","name":"get.menu","line":58},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Pipeline\/Pipeline.php","line":167},{"index":18,"namespace":null,"name":"\/app\/Http\/Middleware\/SessionExpired.php","line":26}],"duration":0.00066,"duration_str":"660\u03bcs","stmt_id":"\/app\/Http\/Menus\/GetSidebarMenu.php:27","connection":"internat_admin_db","start_percent":72.148,"width_percent":3.822},{"sql":"select column_name as `column_name` from information_schema.columns where table_schema = 'internat_admin_db' and table_name = 'roles'","type":"query","params":[],"bindings":["internat_admin_db","roles"],"hints":null,"show_copy":false,"backtrace":[{"index":14,"namespace":null,"name":"\/vendor\/spatie\/laravel-permission\/src\/Models\/Role.php","line":26},{"index":17,"namespace":null,"name":"\/vendor\/spatie\/laravel-permission\/src\/Traits\/HasRoles.php","line":42},{"index":22,"namespace":null,"name":"\/app\/Http\/Controllers\/DashboardController.php","line":32},{"index":23,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Controller.php","line":54},{"index":24,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/ControllerDispatcher.php","line":45}],"duration":0.0013,"duration_str":"1.3ms","stmt_id":"\/vendor\/spatie\/laravel-permission\/src\/Models\/Role.php:26","connection":"internat_admin_db","start_percent":75.97,"width_percent":7.528},{"sql":"select `roles`.*, `model_has_roles`.`model_id` as `pivot_model_id`, `model_has_roles`.`role_id` as `pivot_role_id`, `model_has_roles`.`model_type` as `pivot_model_type` from `roles` inner join `model_has_roles` on `roles`.`id` = `model_has_roles`.`role_id` where `model_has_roles`.`model_id` = 1 and `model_has_roles`.`model_type` = 'App\\Models\\User'","type":"query","params":[],"bindings":["1","App\\Models\\User"],"hints":null,"show_copy":false,"backtrace":[{"index":19,"namespace":null,"name":"\/app\/Http\/Controllers\/DashboardController.php","line":32},{"index":20,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Controller.php","line":54},{"index":21,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/ControllerDispatcher.php","line":45},{"index":22,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":261},{"index":23,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":205}],"duration":0.00078,"duration_str":"780\u03bcs","stmt_id":"\/app\/Http\/Controllers\/DashboardController.php:32","connection":"internat_admin_db","start_percent":83.497,"width_percent":4.517},{"sql":"select count(*) as aggregate from `admissions` where `status` = 3","type":"query","params":[],"bindings":["3"],"hints":null,"show_copy":false,"backtrace":[{"index":15,"namespace":null,"name":"\/app\/Http\/Controllers\/DashboardController.php","line":51},{"index":16,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Controller.php","line":54},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/ControllerDispatcher.php","line":45},{"index":18,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":261},{"index":19,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":205}],"duration":0.00061,"duration_str":"610\u03bcs","stmt_id":"\/app\/Http\/Controllers\/DashboardController.php:51","connection":"internat_admin_db","start_percent":88.014,"width_percent":3.532},{"sql":"select count(*) as aggregate from `admissions` where `status` = 0","type":"query","params":[],"bindings":["0"],"hints":null,"show_copy":false,"backtrace":[{"index":15,"namespace":null,"name":"\/app\/Http\/Controllers\/DashboardController.php","line":52},{"index":16,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Controller.php","line":54},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/ControllerDispatcher.php","line":45},{"index":18,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":261},{"index":19,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":205}],"duration":0.0003,"duration_str":"300\u03bcs","stmt_id":"\/app\/Http\/Controllers\/DashboardController.php:52","connection":"internat_admin_db","start_percent":91.546,"width_percent":1.737},{"sql":"select * from `admissions`","type":"query","params":[],"bindings":[],"hints":null,"show_copy":false,"backtrace":[{"index":15,"namespace":null,"name":"\/app\/Http\/Controllers\/DashboardController.php","line":53},{"index":16,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Controller.php","line":54},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/ControllerDispatcher.php","line":45},{"index":18,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":261},{"index":19,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":205}],"duration":0.00054,"duration_str":"540\u03bcs","stmt_id":"\/app\/Http\/Controllers\/DashboardController.php:53","connection":"internat_admin_db","start_percent":93.283,"width_percent":3.127},{"sql":"select count(*) as aggregate from `admissions` where `status` = 2","type":"query","params":[],"bindings":["2"],"hints":null,"show_copy":false,"backtrace":[{"index":15,"namespace":null,"name":"\/app\/Http\/Controllers\/DashboardController.php","line":54},{"index":16,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Controller.php","line":54},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/ControllerDispatcher.php","line":45},{"index":18,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":261},{"index":19,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":205}],"duration":0.00028000000000000003,"duration_str":"280\u03bcs","stmt_id":"\/app\/Http\/Controllers\/DashboardController.php:54","connection":"internat_admin_db","start_percent":96.41,"width_percent":1.621},{"sql":"select * from `admissions` order by `created_at` desc limit 5","type":"query","params":[],"bindings":[],"hints":null,"show_copy":false,"backtrace":[{"index":14,"namespace":null,"name":"\/app\/Http\/Controllers\/DashboardController.php","line":55},{"index":15,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Controller.php","line":54},{"index":16,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/ControllerDispatcher.php","line":45},{"index":17,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":261},{"index":18,"namespace":null,"name":"\/vendor\/laravel\/framework\/src\/Illuminate\/Routing\/Route.php","line":205}],"duration":0.00034,"duration_str":"340\u03bcs","stmt_id":"\/app\/Http\/Controllers\/DashboardController.php:55","connection":"internat_admin_db","start_percent":98.031,"width_percent":1.969}]},"models":{"data":{"App\\Models\\Admission":53,"Spatie\\Permission\\Models\\Role":2,"App\\Models\\Menus":32,"App\\Models\\Menulist":2,"App\\Models\\RoleHierarchy":4,"App\\Models\\User":1},"count":94},"swiftmailer_mails":{"count":0,"mails":[]},"gate":{"count":0,"messages":[]},"session":{"_token":"zGMBx0v66P9VGrrDE8sahpD34XRwNyfd7rmiAFWq","lastActivityTime":"1764392252","_previous":"array:1 [\n  \"url\" => \"https:\/\/admin.inter-nat.com\/dashboard\"\n]","_flash":"array:2 [\n  \"old\" => []\n  \"new\" => []\n]","login_web_59ba36addc2b2f9401580f014c7f58ea4e30989d":"1","auth":"array:1 [\n  \"password_confirmed_at\" => 1764392251\n]","PHPDEBUGBAR_STACK_DATA":"[]"},"request":{"path_info":"\/dashboard","status_code":"<pre class=sf-dump id=sf-dump-2140996666 data-indent-pad=\"  \"><span class=sf-dump-num>200<\/span>\n<\/pre><script>Sfdump(\"sf-dump-2140996666\", {\"maxDepth\":0})<\/script>\n","status_text":"OK","format":"html","content_type":"text\/html; charset=UTF-8","request_query":"<pre class=sf-dump id=sf-dump-1632350168 data-indent-pad=\"  \">[]\n<\/pre><script>Sfdump(\"sf-dump-1632350168\", {\"maxDepth\":0})<\/script>\n","request_request":"<pre class=sf-dump id=sf-dump-157451375 data-indent-pad=\"  \">[]\n<\/pre><script>Sfdump(\"sf-dump-157451375\", {\"maxDepth\":0})<\/script>\n","request_headers":"<pre class=sf-dump id=sf-dump-501227483 data-indent-pad=\"  \"><span class=sf-dump-note>array:17<\/span> [<samp data-depth=1 class=sf-dump-expanded>\n  \"<span class=sf-dump-key>host<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"19 characters\">admin.inter-nat.com<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>connection<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"10 characters\">keep-alive<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>cache-control<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"9 characters\">max-age=0<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>upgrade-insecure-requests<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str>1<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>user-agent<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"111 characters\">Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>accept<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"135 characters\">text\/html,application\/xhtml+xml,application\/xml;q=0.9,image\/avif,image\/webp,image\/apng,*\/*;q=0.8,application\/signed-exchange;v=b3;q=0.7<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>sec-fetch-site<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"11 characters\">same-origin<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>sec-fetch-mode<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"8 characters\">navigate<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>sec-fetch-user<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"2 characters\">?1<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>sec-fetch-dest<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"8 characters\">document<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>sec-ch-ua<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"65 characters\">&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>sec-ch-ua-mobile<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"2 characters\">?0<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>sec-ch-ua-platform<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"9 characters\">&quot;Windows&quot;<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>referer<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"28 characters\">https:\/\/admin.inter-nat.com\/<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>accept-encoding<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"23 characters\">gzip, deflate, br, zstd<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>accept-language<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"35 characters\">fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>cookie<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"962 characters\">_gid=GA1.2.1748613000.1764161588; _gat_gtag_UA_118965717_3=1; _gat_gtag_UA_118965717_5=1; _ga_4KK5EDXW9S=GS2.1.s1764392249$o15$g0$t1764392249$j60$l0$h0; _ga=GA1.1.1111904265.1762799765; _ga_SBN7PQ4QSD=GS2.1.s1764392249$o15$g0$t1764392249$j60$l0$h0; XSRF-TOKEN=eyJpdiI6InF6Q1ZJQzhaR3htUExPaEJCdHNXS0E9PSIsInZhbHVlIjoiRktuc0ZGWC9sM1dxU05DWGM4UTY3SnA2WklGczRXMnNyMGlEOVpiVmViRTJ0VStRQ0dBZDZ3NnJldWx4UzhJbnB1OHFabFcwb0E3NDZ4VUxJZWFUbzF2ZFdsblI2R0ZLM3pGaEw2a3JHZm85dzlOdWtlUEJraHNaZkh6U0ZZQzYiLCJtYWMiOiI0OGI0NzhhZjcxYWVhMWM2OGRkNDgwMzAzNjlmOTJkMzZjMzc2ODdmMjUwNGE4NzEyZDExMGI3OGUwYjQwYjM2IiwidGFnIjoiIn0%3D; laravel_session=eyJpdiI6InZuVzYrZ092djVVQlF4OWZwN2pyNFE9PSIsInZhbHVlIjoiZzB3b0sxbk1ZVjVNd25ibFF5ckVRa2ZtM0xCaTYzTDlqNU1BYUt5Tm5qR0ZzTWFYQVpaVU1CQzJlTVRTU3NkelE3RlRiNytBamtzNW96T0JCYzdyU3FpVllwUHU4MmM4VHBTZi9BTzJseFlsK2RXbU9RUlMyKzZPb1pScmVoSWciLCJtYWMiOiIwMjJjZDAxMDdiOTA5ZDE3NWU3MmFiNmNjY2Q2YTg3ZTQxYWY4ZGYyM2MxYzQ2Zjc1ZWY2NzUzMzM2MDdiMjdkIiwidGFnIjoiIn0%3D<\/span>\"\n  <\/samp>]\n<\/samp>]\n<\/pre><script>Sfdump(\"sf-dump-501227483\", {\"maxDepth\":0})<\/script>\n","request_server":"<pre class=sf-dump id=sf-dump-1491707411 data-indent-pad=\"  \"><span class=sf-dump-note>array:46<\/span> [<samp data-depth=1 class=sf-dump-expanded>\n  \"<span class=sf-dump-key>REDIRECT_HTTPS<\/span>\" => \"<span class=sf-dump-str title=\"2 characters\">on<\/span>\"\n  \"<span class=sf-dump-key>REDIRECT_SSL_TLS_SNI<\/span>\" => \"<span class=sf-dump-str title=\"19 characters\">admin.inter-nat.com<\/span>\"\n  \"<span class=sf-dump-key>REDIRECT_STATUS<\/span>\" => \"<span class=sf-dump-str title=\"3 characters\">200<\/span>\"\n  \"<span class=sf-dump-key>HTTPS<\/span>\" => \"<span class=sf-dump-str title=\"2 characters\">on<\/span>\"\n  \"<span class=sf-dump-key>SSL_TLS_SNI<\/span>\" => \"<span class=sf-dump-str title=\"19 characters\">admin.inter-nat.com<\/span>\"\n  \"<span class=sf-dump-key>HTTP_HOST<\/span>\" => \"<span class=sf-dump-str title=\"19 characters\">admin.inter-nat.com<\/span>\"\n  \"<span class=sf-dump-key>HTTP_CONNECTION<\/span>\" => \"<span class=sf-dump-str title=\"10 characters\">keep-alive<\/span>\"\n  \"<span class=sf-dump-key>HTTP_CACHE_CONTROL<\/span>\" => \"<span class=sf-dump-str title=\"9 characters\">max-age=0<\/span>\"\n  \"<span class=sf-dump-key>HTTP_UPGRADE_INSECURE_REQUESTS<\/span>\" => \"<span class=sf-dump-str>1<\/span>\"\n  \"<span class=sf-dump-key>HTTP_USER_AGENT<\/span>\" => \"<span class=sf-dump-str title=\"111 characters\">Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36<\/span>\"\n  \"<span class=sf-dump-key>HTTP_ACCEPT<\/span>\" => \"<span class=sf-dump-str title=\"135 characters\">text\/html,application\/xhtml+xml,application\/xml;q=0.9,image\/avif,image\/webp,image\/apng,*\/*;q=0.8,application\/signed-exchange;v=b3;q=0.7<\/span>\"\n  \"<span class=sf-dump-key>HTTP_SEC_FETCH_SITE<\/span>\" => \"<span class=sf-dump-str title=\"11 characters\">same-origin<\/span>\"\n  \"<span class=sf-dump-key>HTTP_SEC_FETCH_MODE<\/span>\" => \"<span class=sf-dump-str title=\"8 characters\">navigate<\/span>\"\n  \"<span class=sf-dump-key>HTTP_SEC_FETCH_USER<\/span>\" => \"<span class=sf-dump-str title=\"2 characters\">?1<\/span>\"\n  \"<span class=sf-dump-key>HTTP_SEC_FETCH_DEST<\/span>\" => \"<span class=sf-dump-str title=\"8 characters\">document<\/span>\"\n  \"<span class=sf-dump-key>HTTP_SEC_CH_UA<\/span>\" => \"<span class=sf-dump-str title=\"65 characters\">&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;<\/span>\"\n  \"<span class=sf-dump-key>HTTP_SEC_CH_UA_MOBILE<\/span>\" => \"<span class=sf-dump-str title=\"2 characters\">?0<\/span>\"\n  \"<span class=sf-dump-key>HTTP_SEC_CH_UA_PLATFORM<\/span>\" => \"<span class=sf-dump-str title=\"9 characters\">&quot;Windows&quot;<\/span>\"\n  \"<span class=sf-dump-key>HTTP_REFERER<\/span>\" => \"<span class=sf-dump-str title=\"28 characters\">https:\/\/admin.inter-nat.com\/<\/span>\"\n  \"<span class=sf-dump-key>HTTP_ACCEPT_ENCODING<\/span>\" => \"<span class=sf-dump-str title=\"23 characters\">gzip, deflate, br, zstd<\/span>\"\n  \"<span class=sf-dump-key>HTTP_ACCEPT_LANGUAGE<\/span>\" => \"<span class=sf-dump-str title=\"35 characters\">fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7<\/span>\"\n  \"<span class=sf-dump-key>HTTP_COOKIE<\/span>\" => \"<span class=sf-dump-str title=\"962 characters\">_gid=GA1.2.1748613000.1764161588; _gat_gtag_UA_118965717_3=1; _gat_gtag_UA_118965717_5=1; _ga_4KK5EDXW9S=GS2.1.s1764392249$o15$g0$t1764392249$j60$l0$h0; _ga=GA1.1.1111904265.1762799765; _ga_SBN7PQ4QSD=GS2.1.s1764392249$o15$g0$t1764392249$j60$l0$h0; XSRF-TOKEN=eyJpdiI6InF6Q1ZJQzhaR3htUExPaEJCdHNXS0E9PSIsInZhbHVlIjoiRktuc0ZGWC9sM1dxU05DWGM4UTY3SnA2WklGczRXMnNyMGlEOVpiVmViRTJ0VStRQ0dBZDZ3NnJldWx4UzhJbnB1OHFabFcwb0E3NDZ4VUxJZWFUbzF2ZFdsblI2R0ZLM3pGaEw2a3JHZm85dzlOdWtlUEJraHNaZkh6U0ZZQzYiLCJtYWMiOiI0OGI0NzhhZjcxYWVhMWM2OGRkNDgwMzAzNjlmOTJkMzZjMzc2ODdmMjUwNGE4NzEyZDExMGI3OGUwYjQwYjM2IiwidGFnIjoiIn0%3D; laravel_session=eyJpdiI6InZuVzYrZ092djVVQlF4OWZwN2pyNFE9PSIsInZhbHVlIjoiZzB3b0sxbk1ZVjVNd25ibFF5ckVRa2ZtM0xCaTYzTDlqNU1BYUt5Tm5qR0ZzTWFYQVpaVU1CQzJlTVRTU3NkelE3RlRiNytBamtzNW96T0JCYzdyU3FpVllwUHU4MmM4VHBTZi9BTzJseFlsK2RXbU9RUlMyKzZPb1pScmVoSWciLCJtYWMiOiIwMjJjZDAxMDdiOTA5ZDE3NWU3MmFiNmNjY2Q2YTg3ZTQxYWY4ZGYyM2MxYzQ2Zjc1ZWY2NzUzMzM2MDdiMjdkIiwidGFnIjoiIn0%3D<\/span>\"\n  \"<span class=sf-dump-key>PATH<\/span>\" => \"<span class=sf-dump-str title=\"70 characters\">\/usr\/local\/sbin:\/usr\/local\/bin:\/usr\/sbin:\/usr\/bin:\/sbin:\/bin:\/snap\/bin<\/span>\"\n  \"<span class=sf-dump-key>SERVER_SIGNATURE<\/span>\" => \"<span class=sf-dump-str title=\"81 characters\">&lt;address&gt;Apache\/2.4.57 (Ubuntu) Server at admin.inter-nat.com Port 443&lt;\/address&gt;<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\"\n  \"<span class=sf-dump-key>SERVER_SOFTWARE<\/span>\" => \"<span class=sf-dump-str title=\"22 characters\">Apache\/2.4.57 (Ubuntu)<\/span>\"\n  \"<span class=sf-dump-key>SERVER_NAME<\/span>\" => \"<span class=sf-dump-str title=\"19 characters\">admin.inter-nat.com<\/span>\"\n  \"<span class=sf-dump-key>SERVER_ADDR<\/span>\" => \"<span class=sf-dump-str title=\"14 characters\">147.182.233.13<\/span>\"\n  \"<span class=sf-dump-key>SERVER_PORT<\/span>\" => \"<span class=sf-dump-str title=\"3 characters\">443<\/span>\"\n  \"<span class=sf-dump-key>REMOTE_ADDR<\/span>\" => \"<span class=sf-dump-str title=\"12 characters\">137.255.51.5<\/span>\"\n  \"<span class=sf-dump-key>DOCUMENT_ROOT<\/span>\" => \"<span class=sf-dump-str title=\"38 characters\">\/var\/www\/html\/innter_nat_admin\/public\/<\/span>\"\n  \"<span class=sf-dump-key>REQUEST_SCHEME<\/span>\" => \"<span class=sf-dump-str title=\"5 characters\">https<\/span>\"\n  \"<span class=sf-dump-key>CONTEXT_PREFIX<\/span>\" => \"\"\n  \"<span class=sf-dump-key>CONTEXT_DOCUMENT_ROOT<\/span>\" => \"<span class=sf-dump-str title=\"38 characters\">\/var\/www\/html\/innter_nat_admin\/public\/<\/span>\"\n  \"<span class=sf-dump-key>SERVER_ADMIN<\/span>\" => \"<span class=sf-dump-str title=\"18 characters\">[no address given]<\/span>\"\n  \"<span class=sf-dump-key>SCRIPT_FILENAME<\/span>\" => \"<span class=sf-dump-str title=\"47 characters\">\/var\/www\/html\/innter_nat_admin\/public\/index.php<\/span>\"\n  \"<span class=sf-dump-key>REMOTE_PORT<\/span>\" => \"<span class=sf-dump-str title=\"5 characters\">53967<\/span>\"\n  \"<span class=sf-dump-key>REDIRECT_URL<\/span>\" => \"<span class=sf-dump-str title=\"10 characters\">\/dashboard<\/span>\"\n  \"<span class=sf-dump-key>GATEWAY_INTERFACE<\/span>\" => \"<span class=sf-dump-str title=\"7 characters\">CGI\/1.1<\/span>\"\n  \"<span class=sf-dump-key>SERVER_PROTOCOL<\/span>\" => \"<span class=sf-dump-str title=\"8 characters\">HTTP\/1.1<\/span>\"\n  \"<span class=sf-dump-key>REQUEST_METHOD<\/span>\" => \"<span class=sf-dump-str title=\"3 characters\">GET<\/span>\"\n  \"<span class=sf-dump-key>QUERY_STRING<\/span>\" => \"\"\n  \"<span class=sf-dump-key>REQUEST_URI<\/span>\" => \"<span class=sf-dump-str title=\"10 characters\">\/dashboard<\/span>\"\n  \"<span class=sf-dump-key>SCRIPT_NAME<\/span>\" => \"<span class=sf-dump-str title=\"10 characters\">\/index.php<\/span>\"\n  \"<span class=sf-dump-key>PHP_SELF<\/span>\" => \"<span class=sf-dump-str title=\"10 characters\">\/index.php<\/span>\"\n  \"<span class=sf-dump-key>REQUEST_TIME_FLOAT<\/span>\" => <span class=sf-dump-num>1764392252.7529<\/span>\n  \"<span class=sf-dump-key>REQUEST_TIME<\/span>\" => <span class=sf-dump-num>1764392252<\/span>\n<\/samp>]\n<\/pre><script>Sfdump(\"sf-dump-1491707411\", {\"maxDepth\":0})<\/script>\n","request_cookies":"<pre class=sf-dump id=sf-dump-1419604572 data-indent-pad=\"  \"><span class=sf-dump-note>array:8<\/span> [<samp data-depth=1 class=sf-dump-expanded>\n  \"<span class=sf-dump-key>_gid<\/span>\" => <span class=sf-dump-const>null<\/span>\n  \"<span class=sf-dump-key>_gat_gtag_UA_118965717_3<\/span>\" => <span class=sf-dump-const>null<\/span>\n  \"<span class=sf-dump-key>_gat_gtag_UA_118965717_5<\/span>\" => <span class=sf-dump-const>null<\/span>\n  \"<span class=sf-dump-key>_ga_4KK5EDXW9S<\/span>\" => <span class=sf-dump-const>null<\/span>\n  \"<span class=sf-dump-key>_ga<\/span>\" => <span class=sf-dump-const>null<\/span>\n  \"<span class=sf-dump-key>_ga_SBN7PQ4QSD<\/span>\" => <span class=sf-dump-const>null<\/span>\n  \"<span class=sf-dump-key>XSRF-TOKEN<\/span>\" => \"<span class=sf-dump-str title=\"40 characters\">zGMBx0v66P9VGrrDE8sahpD34XRwNyfd7rmiAFWq<\/span>\"\n  \"<span class=sf-dump-key>laravel_session<\/span>\" => \"<span class=sf-dump-str title=\"40 characters\">nf3nRXkHvvHAFSmrfHJV8TeWqoJpP1QzwyWep10S<\/span>\"\n<\/samp>]\n<\/pre><script>Sfdump(\"sf-dump-1419604572\", {\"maxDepth\":0})<\/script>\n","response_headers":"<pre class=sf-dump id=sf-dump-1004493616 data-indent-pad=\"  \"><span class=sf-dump-note>array:5<\/span> [<samp data-depth=1 class=sf-dump-expanded>\n  \"<span class=sf-dump-key>content-type<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"24 characters\">text\/html; charset=UTF-8<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>cache-control<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"17 characters\">no-cache, private<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>date<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"29 characters\">Sat, 29 Nov 2025 04:57:32 GMT<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>set-cookie<\/span>\" => <span class=sf-dump-note>array:2<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"414 characters\">XSRF-TOKEN=eyJpdiI6InZVUEFtelJhcEVxcmZnRnBEMUZheFE9PSIsInZhbHVlIjoiOFJKMmtEUEdEdjRLR01xdEtpRXU5SVdVa1RPcEloZnAxUUpJWWJ3S2lkUm9zTFA0a2x6bWZnamE4WXptZU52Wit4azZkSG5DNFdETHFoT3FPV1hINHhta280emg2MlVBZjVSRE9LU1V2YTZSL2M5bno3MW1FS202ZHdYMjdxWG4iLCJtYWMiOiJiNzFlNThkNTY2YWRiZTU3MjNiN2Q5YmNiMmIxZTQ5YWM2ZjM5ODFlZGQ4ZjNkZDk5MmJiZmI3NTQ4ZjhiMmUyIiwidGFnIjoiIn0%3D; expires=Sat, 29-Nov-2025 06:57:32 GMT; Max-Age=7200; path=\/<\/span>\"\n    <span class=sf-dump-index>1<\/span> => \"<span class=sf-dump-str title=\"376 characters\">laravel_session=eyJpdiI6Im5uZXlUYmFyN0ZqejZlbk1LVUxjMUE9PSIsInZhbHVlIjoiRVNZS01MUHduSkF4TVRybW5DYkE1NytSQTFLbG81a1ZTNXN1cFdSUHZtaU5uZ0RIblJOR3VkMG5zT1d3VUpmeHpMRlVKamdzWXV6R2VCZHZMMERGYnd2REd6bllzZWgzL2hhbUVlSmQwWlZSSjdvbjlieEx3ZkRWV1BQUkxRbkUiLCJtYWMiOiJlZjY2ODhiYWZiOTQ1MjBmOTgwZmZhOThhODg0M2E2MDM2NjNjOTE1OTcwZWM4NzU0ZjNkNDRlMjYwYzFjNDEzIiwidGFnIjoiIn0%3D; path=\/; httponly<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>Set-Cookie<\/span>\" => <span class=sf-dump-note>array:2<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    <span class=sf-dump-index>0<\/span> => \"<span class=sf-dump-str title=\"400 characters\">XSRF-TOKEN=eyJpdiI6InZVUEFtelJhcEVxcmZnRnBEMUZheFE9PSIsInZhbHVlIjoiOFJKMmtEUEdEdjRLR01xdEtpRXU5SVdVa1RPcEloZnAxUUpJWWJ3S2lkUm9zTFA0a2x6bWZnamE4WXptZU52Wit4azZkSG5DNFdETHFoT3FPV1hINHhta280emg2MlVBZjVSRE9LU1V2YTZSL2M5bno3MW1FS202ZHdYMjdxWG4iLCJtYWMiOiJiNzFlNThkNTY2YWRiZTU3MjNiN2Q5YmNiMmIxZTQ5YWM2ZjM5ODFlZGQ4ZjNkZDk5MmJiZmI3NTQ4ZjhiMmUyIiwidGFnIjoiIn0%3D; expires=Sat, 29-Nov-2025 06:57:32 GMT; path=\/<\/span>\"\n    <span class=sf-dump-index>1<\/span> => \"<span class=sf-dump-str title=\"376 characters\">laravel_session=eyJpdiI6Im5uZXlUYmFyN0ZqejZlbk1LVUxjMUE9PSIsInZhbHVlIjoiRVNZS01MUHduSkF4TVRybW5DYkE1NytSQTFLbG81a1ZTNXN1cFdSUHZtaU5uZ0RIblJOR3VkMG5zT1d3VUpmeHpMRlVKamdzWXV6R2VCZHZMMERGYnd2REd6bllzZWgzL2hhbUVlSmQwWlZSSjdvbjlieEx3ZkRWV1BQUkxRbkUiLCJtYWMiOiJlZjY2ODhiYWZiOTQ1MjBmOTgwZmZhOThhODg0M2E2MDM2NjNjOTE1OTcwZWM4NzU0ZjNkNDRlMjYwYzFjNDEzIiwidGFnIjoiIn0%3D; path=\/; httponly<\/span>\"\n  <\/samp>]\n<\/samp>]\n<\/pre><script>Sfdump(\"sf-dump-1004493616\", {\"maxDepth\":0})<\/script>\n","session_attributes":"<pre class=sf-dump id=sf-dump-380985557 data-indent-pad=\"  \"><span class=sf-dump-note>array:7<\/span> [<samp data-depth=1 class=sf-dump-expanded>\n  \"<span class=sf-dump-key>_token<\/span>\" => \"<span class=sf-dump-str title=\"40 characters\">zGMBx0v66P9VGrrDE8sahpD34XRwNyfd7rmiAFWq<\/span>\"\n  \"<span class=sf-dump-key>lastActivityTime<\/span>\" => <span class=sf-dump-num>1764392252<\/span>\n  \"<span class=sf-dump-key>_previous<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    \"<span class=sf-dump-key>url<\/span>\" => \"<span class=sf-dump-str title=\"37 characters\">https:\/\/admin.inter-nat.com\/dashboard<\/span>\"\n  <\/samp>]\n  \"<span class=sf-dump-key>_flash<\/span>\" => <span class=sf-dump-note>array:2<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    \"<span class=sf-dump-key>old<\/span>\" => []\n    \"<span class=sf-dump-key>new<\/span>\" => []\n  <\/samp>]\n  \"<span class=sf-dump-key>login_web_59ba36addc2b2f9401580f014c7f58ea4e30989d<\/span>\" => <span class=sf-dump-num>1<\/span>\n  \"<span class=sf-dump-key>auth<\/span>\" => <span class=sf-dump-note>array:1<\/span> [<samp data-depth=2 class=sf-dump-compact>\n    \"<span class=sf-dump-key>password_confirmed_at<\/span>\" => <span class=sf-dump-num>1764392251<\/span>\n  <\/samp>]\n  \"<span class=sf-dump-key>PHPDEBUGBAR_STACK_DATA<\/span>\" => []\n<\/samp>]\n<\/pre><script>Sfdump(\"sf-dump-380985557\", {\"maxDepth\":0})<\/script>\n"}}, "X70dc350173b44bd90971da457c8f7b48");
+
+</script>
+</body>
+</html>
